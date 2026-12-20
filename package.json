@@ -1,22 +1,49 @@
 {
-  "name": "noclaudecrawler-cli",
+  "name": "noclaude-cli",
   "version": "1.0.0",
-  "description": "Generate and validate robots.txt policies for AI crawlers.",
+  "description": "An open-source toolkit empowering developers to control AI crawler access through robots.txt policies.",
   "type": "commonjs",
   "main": "src/index.js",
-  "bin": { "noclaudecrawler": "bin/cli.js" },
-  "files": ["bin/", "src/", "README.md", "LICENSE"],
+  "bin": {
+    "noclaude": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "node --test",
     "check": "node bin/cli.js check"
   },
-  "engines": { "node": ">=18" },
-  "keywords": ["robots-txt", "crawler", "ai", "anthropic", "claudebot", "seo", "web"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "noclaude",
+    "ai",
+    "ai-crawlers",
+    "anthropic",
+    "claude",
+    "claudebot",
+    "gptbot",
+    "robots-txt",
+    "crawler-protection",
+    "web-crawling",
+    "privacy",
+    "open-source",
+    "developer-tools",
+    "nodejs"
+  ],
+  "author": "Munib Ahmad",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/noclaudecrawler.git"
+    "url": "https://github.com/MunibAhmad-dev/noclaude.git"
   },
-  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/noclaudecrawler#readme",
-  "bugs": { "url": "https://github.com/YOUR_GITHUB_USERNAME/noclaudecrawler/issues" }
+  "homepage": "https://github.com/MunibAhmad-dev/noclaude#readme",
+  "bugs": {
+    "url": "https://github.com/MunibAhmad-dev/noclaude/issues"
+  }
 }
